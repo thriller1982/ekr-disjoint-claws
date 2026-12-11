@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this mathematical preprint using the metadata below."
+title: "Intersecting Independent Sets in Disjoint Unions of Claws"
+authors:
+  - family-names: "thriller1982"
+    orcid: "https://orcid.org/0009-0005-9968-512X"
+version: "1.0.0"
+license: CC-BY-4.0
+keywords:
+  - "Erdős–Ko–Rado theory"
+  - "intersecting families"
+  - "independent sets"
+  - "disjoint unions of claws"
+  - "equality cases"
